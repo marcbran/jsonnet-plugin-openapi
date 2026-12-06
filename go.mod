@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/getkin/kin-openapi v0.153.0
 	github.com/google/go-jsonnet v0.22.0
-	github.com/marcbran/jpoet v0.29.0
+	github.com/marcbran/jpoet v0.30.0
 	github.com/marcbran/jsonnet-plugin-http v0.8.1
 	github.com/marcbran/jsonnet-plugin-jsonnet v0.4.0
 	github.com/spf13/cobra v1.10.2
